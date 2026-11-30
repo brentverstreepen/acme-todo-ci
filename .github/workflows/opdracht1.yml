@@ -1,0 +1,18 @@
+name: Opdracht 1 - Omgeving verkennen
+
+on: push
+
+jobs:
+    verkenning:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Toon machine- en mapgegevens
+              run: |
+                  echo "=== Hostname ==="
+                  hostname
+                  echo "=== Gebruiker ==="
+                  whoami
+                  echo "=== Besturingssysteem ==="
+                  uname -a
+                  echo "=== Inhoud werkmap ==="
+                  ls -la
